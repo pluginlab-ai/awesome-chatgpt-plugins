@@ -24,6 +24,7 @@ A curated list of resources, tools, and plugins for ChatGPT plugins.
 
 - [Manifest Parser](https://www.npmjs.com/package/@pluginlab/chatgpt-plugin-validator) - Typescript parser to validate plugin manifest files and get typed results
 - [Create ChatGPT Plugin](https://github.com/SawyerHood/create-chat-gpt-plugin) - Script to create a new plugin using Typescript and Express
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Plugins:
 - [Twilio Plugin](https://gist.github.com/danielgross/0e7a00ea882797acd92ae6779126abe3)
